@@ -1,0 +1,9 @@
+intervention,term,SRC
+diet,penetration:rebound_share,-0.3923965157079128
+transport,transport_reduction:rebound_share,-0.07943994453052391
+combined,penetration:rebound_share,-0.28510233872563195
+combined,penetration:transport_reduction,0.20452204208390193
+combined,penetration:beef_reduction,-0.17750723876384522
+combined,rebound_share:transport_reduction,-0.010322060248615188
+combined,rebound_share:beef_reduction,0.001982651451667653
+combined,transport_reduction:beef_reduction,-0.0004086990273824316
