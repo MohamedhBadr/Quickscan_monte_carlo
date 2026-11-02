@@ -242,13 +242,16 @@ tmux attach -t quickscan
 
 ## 7. Inspect results and resource use
 
-The runner writes two CSV files in the current directory:
+
+The Monte Carlo runner produces the following CSV files:
 
 | Output | Contents |
 | --- | --- |
-| `results_quickscan_mc.csv` | One record per intervention, Monte Carlo draw and environmental indicator; includes sampled parameters and before/after footprint values. 
-|
-| `results_quickscan_resources.csv` | Progress checkpoints and sampled worker CPU, wall-clock and memory statistics. |
+| `results_quickscan_mc.csv` | Complete Monte Carlo results, including sampled parameters and footprint estimates for each intervention, iteration, and environmental indicator. |
+| `results_quickscan_resources.csv` | Computational performance records, including runtime, CPU usage, memory consumption, and progress checkpoints. |
+
+**Note:** The complete Monte Carlo results (`results_quickscan_mc.csv`) could not be uploaded to GitHub due to file size limitations but are available from the authors upon request.
+
 
 Use the wall-clock measurements when discussing elapsed runtime. Summing resident set size (RSS) across forked workers **double-counts shared memory**; the script also reports unique set size (USS) and proportional set size (PSS) where available. Memory measurements are samples at task completion, not guaranteed peak allocations. The total elapsed runtime also includes EXIOBASE loading, which can be a material fraction of a highly optimized simulation.
 
